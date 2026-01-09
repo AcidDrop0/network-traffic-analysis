@@ -1,0 +1,13 @@
+# .gitkeep
+
+This file exists to preserve the data/ directory in Git.
+
+Git doesn't track empty directories, so this placeholder file
+ensures the data/ folder is included in the repository.
+
+## What to do:
+Place your network traffic CSV file here:
+- Filename: network_traffic.csv
+- Location: data/network_traffic.csv
+
+The CSV file itself is excluded from Git (see .gitignore).
